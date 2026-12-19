@@ -55,7 +55,7 @@ tms-requirements/
 - Mỗi Pull Request (PR) phải mention ít nhất 1 issue (ví dụ: `Closes #6`).
 
 ### Liên kết nhanh
-- [Kanban Board — TMS Requirement Tracker](https://github.com/LuongManhHa31/tms-requirements/projects)
+- [Kanban Board — TMS Requirement Tracker](https://github.com/users/LuongManhHa31/projects/1)
 - [Issue Templates](https://github.com/LuongManhHa31/tms-requirements/issues/new/choose)
 - [Traceability Matrix](https://github.com/LuongManhHa31/tms-requirements/blob/main/docs/Traceability.md)
 - [Wiki Traceability](https://github.com/LuongManhHa31/tms-requirements/wiki/Traceability)
